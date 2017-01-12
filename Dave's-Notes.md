@@ -88,3 +88,9 @@ Edit on
   transform: translateY(-50%);
 }
 '''
+##Box model
+There are 2 ways to apply the box model
+```
+box-sizing:content-box; /* Default setting - the original and normally the current way */
+box-sizing:border-box;  /* Newer setting introduced in CSS3 */
+```
