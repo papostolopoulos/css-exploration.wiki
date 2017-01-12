@@ -44,4 +44,47 @@ Floats are used to bring block-content in horizontal alignment, as opposed to on
   clear: both;
 }
 ```
+##Horizontal centering with margin: auto
+When you wish to center a container within its parent container:
+1. Centered containers will only work on block elements.
+2. The centered container must have an assigned width smaller than its parent container. This will prevent the new centered contained from stretching the full width and filling the parent container.
+3. Then the margin can be set to auto which will horizontally center that container by splitting the space on the left and right sides of the container evenly between the two margins.
+##Vertical centering
+Text, images, and containers can be vertically aligned within any container by writing this code:
+'''css
+.element {   
+  position: relative;   
+  top: 50%;   
+  transform: translateY(-50%); 
+}
+'''
+You may need proper vendor prefixes, like -ms-transform and -webkit-transform to make sure it works everywhere. 
+Also Since the 50% transform has a chance of placing an object on a "half pixel", this can cause the content to appear blurry. The solution is to set the parent element to preserve-3d which will fix this issue:
+'''css
+HTML  CSS  JS  Result
+Edit on 
+/* Vertically Alignment Code */
+.text-box p {
+  position: relative;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
 
+.image-box img {
+  position: relative;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.text-block-box p {
+  position: relative;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+'''
