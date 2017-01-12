@@ -91,6 +91,47 @@ Edit on
 ##Box model
 There are 2 ways to apply the box model
 ```
-box-sizing:content-box; /* Default setting - the original and normally the current way */
+box-sizing:content-box; /* Default setting - the original and normally the current way, default for CodePen */
 box-sizing:border-box;  /* Newer setting introduced in CSS3 */
+```
+###Content-box
+Most designers prefer to use the CSS3 border-box sizing method, without understanding this content-box theory, your projects could run into trouble when you overlook the box-sizing setting.
+When calculating width, content-box
+
+```
+Total element width = 
+  container width
++ left padding
++ right padding
++ left border
++ right border
++ left margin
+```
+So for an element that measures 620:
+```css
+box-sizing: content-box; /* Default setting */
+width: 510px;
+margin: 0 25px;
+padding: 0 25px;
+border: 5px solid #000;
+```
+
+###Border-box
+Widths will be deducted from the element automagically when including borders, margins and padding:
+```css
+box-sizing: border-box; 
+width: 620px;
+margin: 0 25px;
+padding: 0 25px;
+border: 5px solid #000;
+```
+
+
+If you want to use this border-box within your own projects and update all the block elements as well, you can use this code:
+```css
+*, 
+*:before, 
+*:after {           
+   box-sizing: border-box; 
+}
 ```
