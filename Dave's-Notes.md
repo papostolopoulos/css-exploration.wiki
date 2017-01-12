@@ -36,7 +36,7 @@ Floats are used to bring block-content in horizontal alignment, as opposed to on
   margin-left: 10px;   
 }
 ```
-##Clear fix hack to fix paragraphs after floats
+##ClearFix hack to bring blocks coming after horizontally aligned blocks, where the last block may be short, to be properly set on the left and below the first horizontally aligned block.
 ```css
 .clearfix:after {
   content: " ";
