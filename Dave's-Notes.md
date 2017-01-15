@@ -135,3 +135,4 @@ If you want to use this border-box within your own projects and update all the b
    box-sizing: border-box; 
 }
 ```
+The use of the * is the universal way to select every HTML element. The :before and :after are new with CSS3 and they are called pseudo elements.
